@@ -1,0 +1,2322 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique de Pagnes Africains - Élégance Authentique</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Variables CSS */
+        :root {
+            --primary: #e91a2f;
+            --secondary: #046c75;
+            --accent: #c3dac3;
+            --dark: #011516;
+            --light: #f8f9fa;
+            --text: #333;
+            --white: #ffffff;
+            --shadow: 0 5px 15px rgba(0,0,0,0.1);
+            --shadow-hover: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        /* Reset et styles de base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--text);
+            line-height: 1.6;
+            overflow-x: hidden;
+            /* Arrière-plan principal avec votre image */
+            background-image: 
+                linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)),
+                url('img/WhatsApp Image 2025-10-04 à 14.55.40_b6372f76.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* En-tête */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('img/WhatsApp Image 2025-10-04 à 14.55.40_b6372f76.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            padding: 20px 0;
+            position: relative;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .contact-info {
+            display: flex;
+            align-items: center;
+        }
+
+        .contact-info i {
+            margin-right: 8px;
+            color: var(--accent);
+        }
+
+        .social-icons a {
+            color: var(--white);
+            margin-left: 15px;
+            font-size: 18px;
+            transition: all 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .logo-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 80px;
+            width: 80px;
+            margin-right: 15px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        .logo-text {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--accent);
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+
+        /* Navigation */
+        nav {
+            background-color: rgba(4, 108, 117, 0.95);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav li {
+            margin: 0 20px;
+            position: relative;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 16px;
+            transition: color 0.3s;
+            padding: 5px 0;
+            position: relative;
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--accent);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover::after,
+        nav a:focus::after {
+            width: 100%;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 100px 0;
+            text-align: center;
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            color: var(--accent);
+        }
+
+        .btn-hero {
+            background: var(--primary);
+            color: var(--white);
+            padding: 15px 40px;
+            font-size: 18px;
+            border-radius: 30px;
+            text-transform: uppercase;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn-hero:hover {
+            background: #c51629;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Page d'accueil personnalisée */
+        .welcome-page {
+            display: none;
+            min-height: 80vh;
+            background: 
+                linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)),
+                url('img/WhatsApp Image 2025-10-04 à 14.55.40_b6372f76.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .welcome-page.active {
+            display: block;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        @keyframes slideIn {
+            from { 
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to { 
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .welcome-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .welcome-icon {
+            font-size: 80px;
+            margin-bottom: 30px;
+            animation: float 3s ease-in-out infinite;
+            color: var(--primary);
+            text-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .welcome-title {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .welcome-message {
+            font-size: 24px;
+            line-height: 1.8;
+            margin-bottom: 40px;
+            color: var(--dark);
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            border-left: 5px solid var(--primary);
+        }
+
+        .welcome-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--accent);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .feature-icon {
+            font-size: 40px;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            color: var(--dark);
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .feature-card p {
+            color: var(--text);
+            font-size: 16px;
+        }
+
+        /* Page À Propos Personnalisée */
+        .about-page {
+            display: none;
+            min-height: 80vh;
+            background: 
+                linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)),
+                url('img/WhatsApp Image 2025-10-04 à 14.55.40_b6372f76.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .about-page.active {
+            display: block;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .about-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .about-icon {
+            font-size: 80px;
+            margin-bottom: 30px;
+            animation: float 3s ease-in-out infinite;
+            color: var(--primary);
+            text-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .about-title {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .about-subtitle {
+            font-size: 20px;
+            color: var(--dark);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .about-text {
+            background: var(--white);
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            border-left: 5px solid var(--primary);
+            line-height: 1.8;
+        }
+
+        .about-text p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            color: var(--text);
+            text-align: justify;
+        }
+
+        .about-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        .about-highlight {
+            background: linear-gradient(120deg, var(--accent) 0%, var(--accent) 100%);
+            background-repeat: no-repeat;
+            background-size: 100% 0.3em;
+            background-position: 0 88%;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .about-values {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .value-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--secondary);
+        }
+
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .value-icon {
+            font-size: 40px;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .value-card h3 {
+            color: var(--dark);
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .value-card p {
+            color: var(--text);
+            font-size: 16px;
+        }
+
+        /* Page Contact Personnalisée */
+        .contact-page {
+            display: none;
+            min-height: 80vh;
+            background: 
+                linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)),
+                url('img/WhatsApp Image 2025-10-04 à 14.55.40_b6372f76.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 100px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .contact-page.active {
+            display: block;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        .contact-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .contact-title {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .contact-subtitle {
+            font-size: 20px;
+            margin-bottom: 50px;
+            color: var(--dark);
+        }
+
+        .contact-options {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .contact-card {
+            background: var(--white);
+            padding: 40px 30px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            text-align: center;
+            border-top: 5px solid var(--primary);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .contact-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+            color: var(--secondary);
+        }
+
+        .whatsapp-card .contact-icon {
+            color: #25D366;
+        }
+
+        .facebook-card .contact-icon {
+            color: #1877F2;
+        }
+
+        .email-card .contact-icon {
+            color: #EA4335;
+        }
+
+        .contact-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .contact-card p {
+            margin-bottom: 25px;
+            color: var(--text);
+        }
+
+        .btn-contact {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--primary);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-contact:hover {
+            background: #c51629;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(233, 26, 47, 0.4);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+        }
+
+        .btn-whatsapp:hover {
+            background: #1da851;
+        }
+
+        .btn-facebook {
+            background: #1877F2;
+        }
+
+        .btn-facebook:hover {
+            background: #1666d9;
+        }
+
+        .btn-email {
+            background: #EA4335;
+        }
+
+        .btn-email:hover {
+            background: #d33426;
+        }
+
+        /* Page Boutique Personnalisée */
+        .boutique-page {
+            display: none;
+            min-height: 80vh;
+            background: 
+                linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)),
+                url('img/WhatsApp Image 2025-10-04 à 14.55.40_b6372f76.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 100px 0;
+            position: relative;
+        }
+
+        .boutique-page.active {
+            display: block;
+            animation: slideIn 0.8s ease-out;
+        }
+
+        .boutique-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .boutique-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .boutique-icon {
+            font-size: 80px;
+            margin-bottom: 30px;
+            animation: float 3s ease-in-out infinite;
+            color: var(--primary);
+            text-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .boutique-title {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .boutique-subtitle {
+            font-size: 20px;
+            color: var(--dark);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Filtres de catégories */
+        .boutique-filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            padding: 10px 20px;
+            background: var(--white);
+            border: 2px solid var(--secondary);
+            color: var(--secondary);
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            background: var(--secondary);
+            color: var(--white);
+        }
+
+        /* Style spécifique pour le bouton Vêtement */
+        .filter-btn[data-filter="Vêtement"] {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        .filter-btn[data-filter="Vêtement"]:hover, 
+        .filter-btn[data-filter="Vêtement"].active {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        /* Galerie d'images */
+        .boutique-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .gallery-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.05);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.8));
+            padding: 20px;
+            color: var(--white);
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+
+        .gallery-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .gallery-price {
+            font-size: 16px;
+            color: var(--accent);
+        }
+
+        /* Modal pour l'image agrandie */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal.active {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal-content {
+            max-width: 90%;
+            max-height: 90%;
+            position: relative;
+        }
+
+        .modal-img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            color: var(--white);
+            font-size: 30px;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .modal-close:hover {
+            color: var(--accent);
+        }
+
+        /* Section Catégories */
+        #categories-section {
+            background: 
+                linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)),
+                url('img/WhatsApp Image 2025-10-04 à 14.55.40_b6372f76.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 60px 0;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 40px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 60px 0 40px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            color: var(--secondary);
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 3px;
+            background-color: var(--primary);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-title p {
+            color: var(--text);
+            max-width: 600px;
+            margin: 20px auto 0;
+        }
+
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+            max-width: 1000px; /* Augmenté pour accommoder 3 cartes */
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .category-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            text-align: center;
+            height: 100%; /* Assure une hauteur uniforme */
+            display: flex;
+            flex-direction: column;
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .category-img {
+            height: 200px;
+            overflow: hidden;
+            flex-shrink: 0; /* Empêche la réduction de l'image */
+        }
+
+        .category-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .category-card:hover .category-img img {
+            transform: scale(1.1);
+        }
+
+        .category-info {
+            padding: 20px;
+            flex-grow: 1; /* Permet au contenu de texte de prendre l'espace restant */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .category-info h3 {
+            color: var(--secondary);
+            margin-bottom: 10px;
+            font-size: 22px;
+            min-height: 30px; /* Hauteur fixe pour les titres */
+        }
+
+        .category-info p {
+            color: var(--text);
+            line-height: 1.5;
+            flex-grow: 1; /* Permet au paragraphe de prendre l'espace disponible */
+        }
+
+        /* Style spécifique pour la carte Vêtement */
+        .category-card:nth-child(3) {
+            border-top: 4px solid var(--primary); /* Bordure colorée pour la différencier */
+        }
+
+        .category-card:nth-child(3) .category-info h3 {
+            color: var(--primary); /* Couleur différente pour le titre Vêtement */
+        }
+
+        /* Section Produits */
+        #products-section {
+            background: 
+                linear-gradient(rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.95)),
+                url('img/WhatsApp Image 2025-10-04 à 14.55.40_b6372f76.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding: 60px 0;
+            border-radius: 20px;
+            margin-bottom: 40px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .product-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .product-img {
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .product-card:hover .product-img img {
+            transform: scale(1.05);
+        }
+
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--primary);
+            color: var(--white);
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            z-index: 2;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-info h3 {
+            margin-bottom: 10px;
+            color: var(--dark);
+        }
+
+        .product-price {
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .product-actions {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .btn-details {
+            background: var(--secondary);
+            color: var(--white);
+            padding: 8px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            flex: 1;
+            text-align: center;
+        }
+
+        .btn-details:hover {
+            background: #034a50;
+            transform: translateY(-2px);
+        }
+
+        .btn-add-cart {
+            background: var(--accent);
+            color: var(--dark);
+            padding: 8px 15px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            flex: 1;
+            text-align: center;
+        }
+
+        .btn-add-cart:hover {
+            background: #a8c5a8;
+            transform: translateY(-2px);
+        }
+
+        /* Section Promotion */
+        #promo-section {
+            background: 
+                linear-gradient(135deg, rgba(4, 108, 117, 0.9) 0%, rgba(233, 26, 47, 0.9) 100%),
+                url('img/WhatsApp Image 2025-10-04 à 14.55.40_b6372f76.jpg');
+            background-size: cover;
+            background-position: center;
+            background-blend-mode: overlay;
+            color: var(--white);
+            padding: 80px 0;
+            text-align: center;
+            margin: 60px 0;
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .promo-banner::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, rgba(233,26,47,0.2), rgba(4,108,117,0.2));
+            z-index: 1;
+        }
+
+        .promo-banner > * {
+            position: relative;
+            z-index: 2;
+        }
+
+        .promo-banner h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .promo-banner p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        /* Pied de page */
+        footer {
+            background: 
+                linear-gradient(rgba(1, 21, 22, 0.95), rgba(1, 21, 22, 0.95)),
+                url('img/WhatsApp Image 2025-10-04 à 14.55.40_b6372f76.jpg');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            padding: 60px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            color: var(--accent);
+            margin-bottom: 20px;
+            font-size: 18px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background-color: var(--primary);
+            bottom: 0;
+            left: 0;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-column ul li i {
+            margin-right: 10px;
+            color: var(--accent);
+        }
+
+        .footer-column a {
+            color: var(--white);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-column a:hover {
+            color: var(--accent);
+            transform: translateX(5px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Back to top button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--primary);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background: #c51629;
+            transform: translateY(-3px);
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 40px;
+            }
+            
+            .welcome-title {
+                font-size: 36px;
+            }
+            
+            .welcome-message {
+                font-size: 20px;
+            }
+            
+            .contact-title {
+                font-size: 36px;
+            }
+            
+            .about-title {
+                font-size: 36px;
+            }
+            
+            .boutique-title {
+                font-size: 36px;
+            }
+            
+            .boutique-gallery {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .categories {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                max-width: 900px;
+                gap: 25px;
+            }
+            
+            .category-info h3 {
+                font-size: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .top-bar {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+            }
+            
+            .logo-section {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 10px;
+            }
+            
+            nav li {
+                margin: 0;
+            }
+            
+            .hero {
+                padding: 60px 0;
+            }
+            
+            .hero h1 {
+                font-size: 32px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            .section-title h2 {
+                font-size: 28px;
+            }
+            
+            .categories,
+            .products {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            }
+            
+            .promo-banner {
+                padding: 50px 20px;
+            }
+            
+            .promo-banner h2 {
+                font-size: 28px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .back-to-top {
+                bottom: 20px;
+                right: 20px;
+                width: 40px;
+                height: 40px;
+            }
+            
+            .welcome-title {
+                font-size: 28px;
+            }
+            
+            .welcome-message {
+                font-size: 18px;
+                padding: 20px;
+            }
+            
+            .welcome-features {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-title {
+                font-size: 28px;
+            }
+            
+            .contact-options {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-title {
+                font-size: 28px;
+            }
+            
+            .about-text {
+                padding: 30px;
+            }
+            
+            .about-values {
+                grid-template-columns: 1fr;
+            }
+            
+            .boutique-title {
+                font-size: 28px;
+            }
+            
+            .boutique-filters {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .boutique-gallery {
+                grid-template-columns: 1fr;
+            }
+            
+            .categories {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                max-width: 800px;
+                gap: 20px;
+            }
+            
+            .category-img {
+                height: 180px;
+            }
+            
+            .category-info {
+                padding: 15px;
+            }
+            
+            .category-info h3 {
+                font-size: 18px;
+            }
+            
+            .category-info p {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .categories {
+                grid-template-columns: 1fr;
+                max-width: 400px;
+            }
+            
+            .category-card {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 28px;
+            }
+            
+            .btn-hero {
+                padding: 12px 30px;
+                font-size: 16px;
+            }
+            
+            .categories,
+            .products {
+                grid-template-columns: 1fr;
+            }
+            
+            .product-actions {
+                flex-direction: column;
+            }
+            
+            .welcome-icon {
+                font-size: 60px;
+            }
+            
+            .welcome-title {
+                font-size: 24px;
+            }
+            
+            .welcome-message {
+                font-size: 16px;
+                padding: 15px;
+            }
+            
+            .contact-icon {
+                font-size: 50px;
+            }
+            
+            .contact-title {
+                font-size: 24px;
+            }
+            
+            .about-icon {
+                font-size: 60px;
+            }
+            
+            .about-title {
+                font-size: 24px;
+            }
+            
+            .about-text {
+                padding: 20px;
+            }
+            
+            .about-text p {
+                font-size: 16px;
+            }
+            
+            .boutique-icon {
+                font-size: 60px;
+            }
+            
+            .boutique-title {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- En-tête -->
+    <header>
+        <div class="container">
+            <div class="top-bar">
+                <div class="contact-info">
+                    <i class="fas fa-phone"></i>
+                    <span>: +(237) 677550802</span>
+                </div>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/17J5kj5i1y/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/237677550802" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="logo-section">
+                <div class="logo">
+                    <!-- NOUVEAU LOGO -->
+                    <img src="img/WhatsApp Image 2025-10-04 à 14.55.40_b6372f76.jpg" alt="Afrique Attitude Logo">
+                    <div class="logo-text">Afrique attitude</div>
+                </div>
+                <!-- Les boutons Connexion et Panier ont été retirés -->
+            </div>
+        </div>
+        
+        <nav>
+            <div class="container">
+                <ul>
+                    <li><a href="#" id="accueil-link">Accueil</a></li>
+                    <li><a href="#" id="categories-link">Catégories</a></li>
+                    <li><a href="#" id="boutique-link">Boutique</a></li>
+                    <li><a href="#" id="promotions-link">Promotions</a></li>
+                    <li><a href="#" id="about-link">À propos</a></li>
+                    <li><a href="#" id="contact-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+        
+        <div class="container">
+            <div class="hero">
+                <h1>Pagnes Africains Authentiques</h1>
+                <p>Découvrez notre collection exclusive de pagnes Kente Gold et Faso Danfani. Qualité premium et livraison rapide.</p>
+                <!-- BOUTON RETIRÉ -->
+            </div>
+        </div>
+    </header>
+
+    <!-- Page d'accueil personnalisée -->
+    <section class="welcome-page" id="welcome-page">
+        <div class="container">
+            <div class="welcome-content">
+                <div class="welcome-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h1 class="welcome-title">Bienvenue chez Afrique attitude</h1>
+                <div class="welcome-message">
+                    ✨ Bienvenue ! Découvrez nos pagnes aux motifs uniques et couleurs éclatantes 🌺.<br>
+                    Style, élégance et tradition… le tout à prix doux 💫.
+                </div>
+                
+                <div class="welcome-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Motifs Uniques</h3>
+                        <p>Des designs authentiques et exclusifs qui racontent l'histoire de l'Afrique</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h3>Qualité Premium</h3>
+                        <p>Tissus de haute qualité pour un confort et une durabilité exceptionnels</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-tags"></i>
+                        </div>
+                        <h3>Prix Doux</h3>
+                        <p>Accessible à tous sans compromis sur la qualité et l'authenticité</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page À Propos Personnalisée -->
+    <section class="about-page" id="about-page">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-header">
+                    <div class="about-icon">
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <h1 class="about-title">À propos de nous</h1>
+                    <p class="about-subtitle">Découvrez l'histoire et les valeurs de Afrique attitude</p>
+                </div>
+                
+                <div class="about-text">
+                    <p>
+                        Notre boutique est spécialisée dans la vente de pagnes authentiques et de haute qualité. 
+                        Nous sélectionnons avec soin des tissus uniques, aux motifs raffinés et aux couleurs vibrantes, 
+                        afin d'offrir à notre clientèle des pièces qui allient <span class="about-highlight">élégance, tradition et modernité</span>.
+                    </p>
+                    
+                    <p>
+                        Notre mission est de mettre en valeur le patrimoine textile africain tout en répondant aux attentes 
+                        d'une clientèle exigeante. Chaque pagne que nous proposons est plus qu'un simple tissu : 
+                        c'est une <span class="about-highlight">expression de style, de culture et de prestige</span>.
+                    </p>
+                    
+                    <p>
+                        Avec nous, vous avez la garantie d'un service professionnel, d'une écoute attentive et de collections 
+                        qui s'adaptent à toutes vos occasions, qu'il s'agisse d'événements, de créations vestimentaires 
+                        ou d'un usage quotidien.
+                    </p>
+                    
+                    <p>
+                        <span class="about-highlight">Élégance, qualité et authenticité</span> : notre engagement envers vous.
+                    </p>
+                </div>
+                
+                <div class="about-values">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h3>Qualité Supérieure</h3>
+                        <p>Des tissus sélectionnés pour leur durabilité et leur beauté exceptionnelle</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Authenticité</h3>
+                        <p>Des motifs traditionnels qui célèbrent la richesse culturelle africaine</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Passion</h3>
+                        <p>Notre dévouement à promouvoir l'artisanat textile africain</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Contact Personnalisée -->
+    <section class="contact-page" id="contact-page">
+        <div class="container">
+            <div class="contact-content">
+                <h1 class="contact-title">Contactez-Nous</h1>
+                <p class="contact-subtitle">Choisissez votre méthode de contact préférée</p>
+                
+                <div class="contact-options">
+                    <div class="contact-card whatsapp-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3>WhatsApp</h3>
+                        <p>Contactez-nous directement sur WhatsApp pour une réponse rapide et personnalisée</p>
+                        <a href="https://wa.me/237677550802" target="_blank" class="btn-contact btn-whatsapp">
+                            <i class="fab fa-whatsapp"></i> Ouvrir WhatsApp
+                        </a>
+                    </div>
+                    
+                    <div class="contact-card facebook-card">
+                        <div class="contact-icon">
+                            <i class="fab fa-facebook-messenger"></i>
+                        </div>
+                        <h3>Facebook</h3>
+                        <p>Envoyez-nous un message sur Facebook Messenger pour toute question</p>
+                        <a href="https://www.facebook.com/share/17J5kj5i1y/?mibextid=wwXIfr" target="_blank" class="btn-contact btn-facebook">
+                            <i class="fab fa-facebook-f"></i> Ouvrir Facebook
+                        </a>
+                    </div>
+                    
+                    <div class="contact-card email-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>Envoyez-nous un email pour toute demande d'information ou question</p>
+                        <a href="mailto:lilianetaffe@gmail.com" class="btn-contact btn-email">
+                            <i class="fas fa-envelope"></i> Envoyer un Email
+                        </a>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 50px; padding: 20px; background: var(--white); border-radius: 10px; box-shadow: var(--shadow);">
+                    <h3 style="color: var(--secondary); margin-bottom: 15px;">Informations de Contact</h3>
+                    <p><i class="fas fa-phone" style="color: var(--primary); margin-right: 10px;"></i> <strong>Téléphone :</strong> +(237) 677550802</p>
+                    <p><i class="fas fa-envelope" style="color: var(--primary); margin-right: 10px;"></i> <strong>Email :</strong> lilianetaffe@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt" style="color: var(--primary); margin-right: 10px;"></i> <strong>Adresse :</strong> Douala, Cameroun</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Boutique Personnalisée -->
+    <section class="boutique-page" id="boutique-page">
+        <div class="container">
+            <div class="boutique-content">
+                <div class="boutique-header">
+                    <div class="boutique-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h1 class="boutique-title">Notre Boutique</h1>
+                    <p class="boutique-subtitle">Découvrez notre collection complète de pagnes africains</p>
+                </div>
+                
+                <!-- Filtres de catégories -->
+                <div class="boutique-filters">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="Faso Danfani">Faso Danfani</button>
+                    <button class="filter-btn" data-filter="Kente Gold">Kente Gold</button>
+                    <button class="filter-btn" data-filter="Vêtement">Vêtements</button>
+                </div>
+                
+                <!-- Galerie d'images -->
+                <div class="boutique-gallery">
+                    <!-- Les images seront chargées dynamiquement ici -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal pour l'image agrandie -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="modal-close" id="modalClose">&times;</span>
+            <img class="modal-img" id="modalImg" src="" alt="">
+        </div>
+    </div>
+
+    <!-- Section Catégories -->
+    <section class="container" id="categories-section">
+        <div class="section-title">
+            <h2>Nos Catégories</h2>
+            <p>Découvrez nos trois principales catégories de produits</p>
+        </div>
+        
+        <div class="categories">
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="img/IMG-20251003-WA0032.jpg" alt="Faso Danfani">
+                </div>
+                <div class="category-info">
+                    <h3>Faso Danfani</h3>
+                    <p>Authentique, chic et 100 % coton, il révèle votre style avec fierté et raffinement. ✨</p>
+                </div>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="img/IMG-20251003-WA0054.jpg" alt="Kente Gold">
+                </div>
+                <div class="category-info">
+                    <h3>Kente Gold</h3>
+                    <p>Un tissu royal, vibrant et élégant, symbole de prestige et de tradition. ✨</p>
+                </div>
+            </div>
+            
+            <div class="category-card">
+                <div class="category-img">
+                    <img src="img/IMG-20251004-WA0024.jpg" alt="Vêtement">
+                </div>
+                <div class="category-info">
+                    <h3>Vêtements</h3>
+                    <p>Des créations uniques et élégantes prêtes à porter, alliant tradition et modernité. ✨</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Produits -->
+    <section class="container" id="products-section">
+        <div class="section-title">
+            <h2>Nos Produits Populaires</h2>
+            <p>Découvrez nos pagnes les plus appréciés</p>
+        </div>
+        
+        <div class="products">
+            <!-- Produit 1 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="img/IMG-20251003-WA0047.jpg" alt="Faso Danfani">
+                    <div class="product-badge">Nouveau</div>
+                </div>
+                <div class="product-info">
+                    <h3>Faso Danfani</h3>
+                    <p>Bleu royal,bordeaux profond et terre cuite rayee</p>
+                    <div class="product-price">30.000 FCFA</div>
+                    <div class="product-actions">
+                        <a href="#" class="btn-details">Détails</a>
+                        <a href="#" class="btn-add-cart">Ajouter au panier</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Produit 2 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Pagne Africain 2">
+                    <div class="product-badge">Promo</div>
+                </div>
+                <div class="product-info">
+                    <h3>Pagne Bazin Royal</h3>
+                    <p>Bazin riche couleur pourpre</p>
+                    <div class="product-price">18.000 FCFA</div>
+                    <div class="product-actions">
+                        <a href="#" class="btn-details">Détails</a>
+                        <a href="#" class="btn-add-cart">Ajouter au panier</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Produit 3 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1567401893416-8f1b94ddccb5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Pagne Africain 3">
+                </div>
+                <div class="product-info">
+                    <h3>Pagne Java Tradition</h3>
+                    <p>Motif traditionnel jaune et noir</p>
+                    <div class="product-price">15.000 FCFA</div>
+                    <div class="product-actions">
+                        <a href="#" class="btn-details">Détails</a>
+                        <a href="#" class="btn-add-cart">Ajouter au panier</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Produit 4 -->
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Pagne Africain 4">
+                </div>
+                <div class="product-info">
+                    <h3>Pagne Brodé Artisanal</h3>
+                    <p>Broderie main motifs ethniques</p>
+                    <div class="product-price">25.000 FCFA</div>
+                    <div class="product-actions">
+                        <a href="#" class="btn-details">Détails</a>
+                        <a href="#" class="btn-add-cart">Ajouter au panier</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Promotion -->
+    <section class="container" id="promo-section">
+        <div class="promo-banner">
+            <h2>Promotion Spéciale</h2>
+            <p>✨ Doublez votre style, réduisez votre prix : -10 % dès deux pagnes achetés.</p>
+            <!-- BOUTON RETIRÉ -->
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Boutique</h3>
+                    <ul>
+                        <li><a href="#" id="footer-accueil-link">Accueil</a></li>
+                        <li><a href="#" id="footer-categories-link">Catégories</a></li>
+                        <li><a href="#" id="footer-boutique-link">Boutique</a></li>
+                        <li><a href="#" id="footer-promotions-link">Promotions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Informations</h3>
+                    <ul>
+                        <li><a href="#" id="footer-about-link">À propos</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><a href="#" id="footer-contact-link">Nous contacter</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> Douala, Cameroun</li>
+                        <li><i class="fas fa-phone"></i> +237 677550802</li>
+                        <li><i class="fas fa-envelope"></i> lilianetaffe@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Afrique Attitude - Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton retour en haut -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Script pour la galerie d'images de la boutique
+            const galleryContainer = document.querySelector('.boutique-gallery');
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImg');
+            const modalClose = document.getElementById('modalClose');
+
+            // DONNÉES DES IMAGES - REMPLACEZ CES LIENS PAR VOS PROPRES IMAGES
+            const images = [
+                {
+                    src: 'img/IMG-20251003-WA0032.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0033.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0034.jpg',
+                    category: 'java',
+                    title: 'Pagne Java Tradition',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0035.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0036.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0037.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0038.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0039.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0040.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0041.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0042.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0043.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0044.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0045.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0046.jpg',
+                    category: 'Faso Danfani',
+                    title: 'Faso Danfani',
+                    price: '30.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0047.jpg',
+                    category: 'Kente Gold',
+                    title: 'Kente Gold',
+                    price: '22.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0048.jpg',
+                    category: 'Kente Gold',
+                    title: 'Kente Gold',
+                    price: '22.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0049.jpg',
+                    category: 'Kente Gold',
+                    title: 'Kente Gold',
+                    price: '22.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0050.jpg',
+                    category: 'Kente Gold',
+                    title: 'Kente Gold',
+                    price: '22.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0051.jpg',
+                    category: 'Kente Gold',
+                    title: 'Kente Gold',
+                    price: '22.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0052.jpg',
+                    category: 'Kente Gold',
+                    title: 'Kente Gold',
+                    price: '22.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0053.jpg',
+                    category: 'Kente Gold',
+                    title: 'Kente Gold',
+                    price: '22.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0055.jpg',
+                    category: 'Kente Gold',
+                    title: 'Kente Gold',
+                    price: '22.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0056.jpg',
+                    category: 'Kente Gold',
+                    title: 'Kente Gold',
+                    price: '22.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251003-WA0057.jpg',
+                    category: 'Kente Gold',
+                    title: 'Kente Gold',
+                    price: '22.000 FCFA'
+                },
+                // Ajouter des images pour la catégorie Vêtement
+                {
+                    src: 'img/IMG-20251004-WA0023.jpg',
+                    category: 'Vêtement',
+                    title: 'Robe Africaine Élégante',
+                    price: '45.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251004-WA0024.jpg',
+                    category: 'Vêtement',
+                    title: 'Ensemble Traditionnel',
+                    price: '50.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251004-WA0025.jpg',
+                    category: 'Vêtement',
+                    title: 'Ensemble Traditionnel',
+                    price: '50.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251004-WA0026.jpg',
+                    category: 'Vêtement',
+                    title: 'Ensemble Traditionnel',
+                    price: '50.000 FCFA'
+                },
+                {
+                    src: 'img/IMG-20251004-WA0027.jpg',
+                    category: 'Vêtement',
+                    title: 'Ensemble Traditionnel',
+                    price: '50.000 FCFA'
+                },
+                {
+                    src: 'img/WhatsApp Image 2025-10-05 à 20.25.14_6d3ff105.jpg',
+                    category: 'Vêtement',
+                    title: 'Ensemble Traditionnel',
+                    price: '50.000 FCFA'
+                },
+                {
+                    src: 'img/WhatsApp Image 2025-10-05 à 20.25.14_55bd0327.jpg',
+                    category: 'Vêtement',
+                    title: 'Ensemble Traditionnel',
+                    price: '50.000 FCFA'
+                }
+            ];
+
+            // Fonction pour afficher les images
+            function displayImages(filter = 'all') {
+                galleryContainer.innerHTML = '';
+                
+                const filteredImages = filter === 'all' 
+                    ? images 
+                    : images.filter(img => img.category === filter);
+                
+                filteredImages.forEach(image => {
+                    const galleryItem = document.createElement('div');
+                    galleryItem.className = 'gallery-item';
+                    galleryItem.setAttribute('data-category', image.category);
+                    
+                    galleryItem.innerHTML = `
+                        <img src="${image.src}" alt="${image.title}" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <div class="gallery-title">${image.title}</div>
+                            <div class="gallery-price">${image.price}</div>
+                        </div>
+                    `;
+                    
+                    galleryItem.addEventListener('click', function() {
+                        modalImg.src = image.src;
+                        modalImg.alt = image.title;
+                        modal.classList.add('active');
+                    });
+                    
+                    galleryContainer.appendChild(galleryItem);
+                });
+            }
+
+            // Initialisation de la galerie
+            displayImages();
+
+            // Filtrage des images
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Retirer la classe active de tous les boutons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Ajouter la classe active au bouton cliqué
+                    this.classList.add('active');
+                    
+                    // Filtrer les images
+                    const filter = this.getAttribute('data-filter');
+                    displayImages(filter);
+                });
+            });
+
+            // Fermer la modal
+            modalClose.addEventListener('click', function() {
+                modal.classList.remove('active');
+            });
+
+            // Fermer la modal en cliquant à l'extérieur
+            modal.addEventListener('click', function(e) {
+                if (e.target === modal) {
+                    modal.classList.remove('active');
+                }
+            });
+
+            // Script pour la navigation
+            const welcomePage = document.getElementById('welcome-page');
+            const aboutPage = document.getElementById('about-page');
+            const contactPage = document.getElementById('contact-page');
+            const boutiquePage = document.getElementById('boutique-page');
+            const categoriesSection = document.getElementById('categories-section');
+            const productsSection = document.getElementById('products-section');
+            const promoSection = document.getElementById('promo-section');
+            
+            const accueilLink = document.getElementById('accueil-link');
+            const categoriesLink = document.getElementById('categories-link');
+            const aboutLink = document.getElementById('about-link');
+            const contactLink = document.getElementById('contact-link');
+            const boutiqueLink = document.getElementById('boutique-link');
+            const promotionsLink = document.getElementById('promotions-link');
+            
+            const footerAccueilLink = document.getElementById('footer-accueil-link');
+            const footerCategoriesLink = document.getElementById('footer-categories-link');
+            const footerAboutLink = document.getElementById('footer-about-link');
+            const footerContactLink = document.getElementById('footer-contact-link');
+            const footerBoutiqueLink = document.getElementById('footer-boutique-link');
+            const footerPromotionsLink = document.getElementById('footer-promotions-link');
+
+            function showWelcomePage() {
+                // Masquer toutes les sections principales et les pages spéciales
+                hideAllSections();
+                
+                // Afficher la page d'accueil
+                welcomePage.classList.add('active');
+                
+                // Faire défiler vers le haut
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            }
+
+            function showAboutPage() {
+                // Masquer toutes les sections principales et les autres pages spéciales
+                hideAllSections();
+                
+                // Afficher la page à propos
+                aboutPage.classList.add('active');
+                
+                // Faire défiler vers le haut
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            }
+
+            function showContactPage() {
+                // Masquer toutes les sections principales et les autres pages spéciales
+                hideAllSections();
+                
+                // Afficher la page contact
+                contactPage.classList.add('active');
+                
+                // Faire défiler vers le haut
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            }
+
+            function showBoutiquePage() {
+                // Masquer toutes les sections principales et les autres pages spéciales
+                hideAllSections();
+                
+                // Afficher la page boutique
+                boutiquePage.classList.add('active');
+                
+                // Faire défiler vers le haut
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            }
+
+            function showPromotionsOnly() {
+                // Masquer toutes les sections principales et les pages spéciales
+                hideAllSections();
+                
+                // Afficher uniquement la section promotion
+                promoSection.style.display = 'block';
+                
+                // Faire défiler vers la section promotion
+                promoSection.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+
+            function showCategoriesOnly() {
+                // Masquer toutes les sections principales et les pages spéciales
+                hideAllSections();
+                
+                // Afficher uniquement la section catégories
+                categoriesSection.style.display = 'block';
+                
+                // Faire défiler vers la section catégories
+                categoriesSection.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+
+            function showMainSections() {
+                // Masquer les pages spéciales
+                hideAllSections();
+                
+                // Afficher toutes les sections principales
+                categoriesSection.style.display = 'block';
+                productsSection.style.display = 'block';
+                promoSection.style.display = 'block';
+            }
+
+            function hideAllSections() {
+                // Masquer toutes les pages spéciales
+                welcomePage.classList.remove('active');
+                aboutPage.classList.remove('active');
+                contactPage.classList.remove('active');
+                boutiquePage.classList.remove('active');
+                
+                // Masquer toutes les sections principales
+                categoriesSection.style.display = 'none';
+                productsSection.style.display = 'none';
+                promoSection.style.display = 'none';
+            }
+
+            // Événements pour les liens d'accueil
+            accueilLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                showWelcomePage();
+            });
+
+            footerAccueilLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                showWelcomePage();
+            });
+
+            // Événements pour les liens Catégories
+            categoriesLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                showCategoriesOnly();
+            });
+
+            footerCategoriesLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                showCategoriesOnly();
+            });
+
+            // Événements pour les liens À propos
+            aboutLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                showAboutPage();
+            });
+
+            footerAboutLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                showAboutPage();
+            });
+
+            // Événements pour les liens de contact
+            contactLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                showContactPage();
+            });
+
+            footerContactLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                showContactPage();
+            });
+
+            // Événements pour les liens de boutique
+            boutiqueLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                showBoutiquePage();
+            });
+
+            footerBoutiqueLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                showBoutiquePage();
+            });
+
+            // Événements pour les liens de promotions
+            promotionsLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                showPromotionsOnly();
+            });
+
+            footerPromotionsLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                showPromotionsOnly();
+            });
+
+            // Afficher la page d'accueil au chargement initial
+            showWelcomePage();
+
+            // Script pour le bouton retour en haut
+            const backToTopButton = document.getElementById('backToTop');
+            
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    backToTopButton.classList.add('visible');
+                } else {
+                    backToTopButton.classList.remove('visible');
+                }
+            });
+            
+            backToTopButton.addEventListener('click', function(e) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>   
